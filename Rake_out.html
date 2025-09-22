@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAKE Container</title>
+  <link rel="stylesheet" href="style.css">
+  
+
+</head>
+<body>
+
+  <!-- nav bar -->
+   <header class="navbar">
+  <div class="logo">
+    <a href="/" style="text-decoration: none; color: inherit;">RAKE</a>
+  </div>
+</header>
+
+   <!-- hero section -->
+    <section class="hero">
+      <h1>Rake OUT</h1>
+    </section>
+    <!-- train details -->
+     <form method="POST" action="/Rake_out" class="form-horizontal">
+    <div>
+        <input type="text" name="datetime_range" placeholder="Select Date Time Range">
+    </div>
+    <div>
+        <input type="text" name="train_no" placeholder="Train No.">
+    </div>
+    <div>
+        <input type="text" name="track_no" placeholder="Track No.">
+    </div>
+    <div>
+        <button type="submit" >Submit</button>
+    </div>
+</form>
+
+
+    <div class="train_info">
+  <button class="train_box" onclick="location.href='/Rake_out_table'">TRAIN NO:</button>
+  <button class="train_box" onclick="location.href='/Rake_out_table'">TRAIN NO:</button>
+</div>
+</body>
+</html>

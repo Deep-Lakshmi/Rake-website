@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rake Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <!-- nav bar -->
+   <header class="navbar">
+  <div class="logo">
+    <a href="/" style="text-decoration: none; color: inherit;">RAKE</a>
+  </div>
+</header>
+
+  <div class="container">
+     <button onclick="location.href='/Rake_in'" class="back-btn">Rake In</button>
+
+    <div class="table-box">
+      <div class="train-title">TRAIN NO:</div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Wagon</th>
+            <th>Container</th>
+            <th>ISO</th>
+            <th>Time</th>
+            <th>Match Found</th>
+          </tr>
+        </thead>
+        
+       <tbody>
+  
+{% if rows %}
+            {% for row in rows %}
+              <tr>
+                <td>{{ row.wagon }}</td>
+                <td>{{ row.container }}</td>
+                <td>{{ row.iso }}</td>
+                <td>{{ row.time }}</td>
+                <td>{{ row.match_found }}</td>
+              </tr>
+            {% endfor %}
+          {% else %}
+            <tr>
+              <td colspan="5" style="text-align:center;">No records found</td>
+            </tr>
+          {% endif %}
+</tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
